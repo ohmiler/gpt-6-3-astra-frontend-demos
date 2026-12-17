@@ -1,0 +1,11 @@
+ORBITAL / IMAGE CREDITS
+
+The Earth surface, cloud, night lights, Mars surface and lunar relief maps are adapted
+from Solar System Scope by INOVE, https://www.solarsystemscope.com/textures/
+under Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+Maps are resized, compressed, and lit with custom shaders. The Moon map supplies
+the asteroid texture. Planet thumbnails are rendered from the same materials.
+
+Nyx, the Kestrel-1 spacecraft, the starfield backdrop and the ringed planet symbol
+are original AI-generated assets created for this fictional initiative.
+Mission names, events, telemetry and expedition passes are simulated.
